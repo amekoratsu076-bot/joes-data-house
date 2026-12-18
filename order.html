@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Place an Order | Joe's Data House</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">Joe's Data House</a>
+      <button id="menu-toggle" class="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        ☰
+      </button>
+      <nav id="primary-nav" class="nav-links" aria-label="Main Navigation">
+        <a href="index.html">Bundles</a>
+        <a href="order.html" class="active">Place Order</a>
+        <button id="theme-toggle" class="theme-btn" type="button">🌙 Dark Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="order-page">
+    <div class="container order-layout">
+      <section class="form-card">
+        <h1>Order Your Data Bundle</h1>
+        <p class="form-intro">
+          Double-check the recipient phone number before submitting—data transfers cannot be reversed once sent.
+        </p>
+
+        <form id="data-order-form" novalidate>
+          <div class="form-group">
+            <label for="customer-name">Your Name</label>
+            <input type="text" id="customer-name" name="customerName" placeholder="e.g., Kwame Mensah" required />
+            <small class="error-msg" id="name-error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="network-select">Select Network</label>
+            <select id="network-select" name="network" required>
+              <option value="">-- Choose a network --</option>
+              <option value="MTN">MTN Ghana</option>
+              <option value="Telecel">Telecel Ghana</option>
+              <option value="AirtelTigo">AirtelTigo</option>
+            </select>
+            <small class="error-msg" id="network-error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="recipient-phone">Recipient Phone Number (10 digits)</label>
+            <input type="tel" id="recipient-phone" name="phone" placeholder="e.g., 0241234567" maxlength="10" required />
+            <small class="error-msg" id="phone-error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="bundle-select">Choose Data Package</label>
+            <select id="bundle-select" name="bundle" required>
+              <option value="">-- Select package --</option>
+              <option value="2GB - GHS 11">2 GB — GHS 11.00</option>
+              <option value="5GB - GHS 25">5 GB — GHS 25.00</option>
+              <option value="10GB - GHS 48">10 GB — GHS 48.00</option>
+              <option value="5GB - GHS 23">Telecel 5 GB — GHS 23.00</option>
+              <option value="15GB - GHS 62">Telecel 15 GB — GHS 62.00</option>
+              <option value="6GB - GHS 24">AirtelTigo 6 GB — GHS 24.00</option>
+            </select>
+            <small class="error-msg" id="bundle-error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="momo-reference">MoMo Transaction ID (Optional)</label>
+            <input type="text" id="momo-reference" name="momoRef" placeholder="Enter ID if you've already paid" />
+          </div>
+
+          <button type="submit" class="btn btn-primary full-width">Confirm &amp; Generate Order</button>
+        </form>
+
+        <div id="order-confirmation" class="confirmation-box hidden" role="status" aria-live="polite"></div>
+      </section>
+
+      <aside class="info-card">
+        <img
+          src="https://unsplash.com"
+          alt="Mobile phone displaying digital payment confirmation"
+        />
+        <h2>How Payment Works</h2>
+        <ol class="steps-list">
+          <li>Fill out the form with the exact number receiving the data.</li>
+          <li>Send the bundle amount via <strong>MTN MoMo: 055 000 1234</strong> (Name: <em>Joe's Data House</em>).</li>
+          <li>Use your recipient phone number as the payment reference.</li>
+          <li>Receive your data alert within 5–15 minutes!</li>
+        </ol>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Joe's Data House • Accra &amp; Kumasi, Ghana.</p>
+      <p>Need help? Call or WhatsApp 055 000 1234</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

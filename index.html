@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joe's Data House | Fast & Affordable Data Bundles in Ghana</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">Joe's Data House</a>
+      <button id="menu-toggle" class="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        ☰
+      </button>
+      <nav id="primary-nav" class="nav-links" aria-label="Main Navigation">
+        <a href="index.html" class="active">Bundles</a>
+        <a href="order.html">Place Order</a>
+        <button id="theme-toggle" class="theme-btn" type="button">🌙 Dark Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">Instant Delivery • No Expiry Bundles</span>
+          <h1>Stay connected without breaking the bank.</h1>
+          <p>
+            Whether you're streaming lectures on campus, working remotely, or catching the weekend match, we deliver reliable MTN, Telecel, and AirtelTigo bundles straight to your line within minutes.
+          </p>
+          <div class="hero-actions">
+            <a href="order.html" class="btn btn-primary">Order a Bundle Now</a>
+            <a href="#bundles" class="btn btn-secondary">Compare Prices</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="https://unsplash.com"
+            alt="Student browsing fast internet on a smartphone and laptop"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="bundles" class="bundles-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Today's Data Deals</h2>
+          <p>Filter by your network below and click any package to pre-fill your order.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter bundles by network">
+          <button class="filter-btn active" data-network="all">All Networks</button>
+          <button class="filter-btn" data-network="MTN">MTN</button>
+          <button class="filter-btn" data-network="Telecel">Telecel</button>
+          <button class="filter-btn" data-network="AirtelTigo">AirtelTigo</button>
+        </div>
+
+        <div class="bundle-grid" id="bundle-grid">
+          <article class="bundle-card mtn" data-network="MTN">
+            <span class="net-tag tag-mtn">MTN Non-Expiry</span>
+            <h3>2 GB</h3>
+            <p class="price">GHS 11.00</p>
+            <p class="desc">Great for daily WhatsApp, browsing, and quick downloads.</p>
+            <a href="order.html?network=MTN&bundle=2GB%20-%20GHS%2011" class="btn btn-outline">Select Bundle</a>
+          </article>
+
+          <article class="bundle-card mtn" data-network="MTN">
+            <span class="net-tag tag-mtn">MTN Non-Expiry</span>
+            <h3>5 GB</h3>
+            <p class="price">GHS 25.00</p>
+            <p class="desc">Best value for students, Zoom classes, and social media.</p>
+            <a href="order.html?network=MTN&bundle=5GB%20-%20GHS%2025" class="btn btn-outline">Select Bundle</a>
+          </article>
+
+          <article class="bundle-card mtn" data-network="MTN">
+            <span class="net-tag tag-mtn">MTN Non-Expiry</span>
+            <h3>10 GB</h3>
+            <p class="price">GHS 48.00</p>
+            <p class="desc">Heavy streaming, assignments, and hotspot sharing.</p>
+            <a href="order.html?network=MTN&bundle=10GB%20-%20GHS%2048" class="btn btn-outline">Select Bundle</a>
+          </article>
+
+          <article class="bundle-card telecel" data-network="Telecel">
+            <span class="net-tag tag-telecel">Telecel Bundle</span>
+            <h3>5 GB</h3>
+            <p class="price">GHS 23.00</p>
+            <p class="desc">Fast 4G speeds with zero rollover headaches.</p>
+            <a href="order.html?network=Telecel&bundle=5GB%20-%20GHS%2023" class="btn btn-outline">Select Bundle</a>
+          </article>
+
+          <article class="bundle-card telecel" data-network="Telecel">
+            <span class="net-tag tag-telecel">Telecel Bundle</span>
+            <h3>15 GB</h3>
+            <p class="price">GHS 62.00</p>
+            <p class="desc">Built for remote workers and movie nights.</p>
+            <a href="order.html?network=Telecel&bundle=15GB%20-%20GHS%2062" class="btn btn-outline">Select Bundle</a>
+          </article>
+
+          <article class="bundle-card airteltigo" data-network="AirtelTigo">
+            <span class="net-tag tag-at">AirtelTigo BigTime</span>
+            <h3>6 GB</h3>
+            <p class="price">GHS 24.00</p>
+            <p class="desc">Reliable everyday data that never expires.</p>
+            <a href="order.html?network=AirtelTigo&bundle=6GB%20-%20GHS%2024" class="btn btn-outline">Select Bundle</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-section">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <h3>5–15 Mins Delivery</h3>
+          <p>Orders are processed immediately upon MoMo confirmation between 7:00 AM and 10:30 PM daily.</p>
+        </div>
+        <div class="trust-item">
+          <h3>No-Expiry Guarantee</h3>
+          <p>Your data stays in your wallet until you finish using every single megabyte.</p>
+        </div>
+        <div class="trust-item">
+          <h3>Direct Human Support</h3>
+          <p>Typed the wrong digit? Reach Joe directly on WhatsApp at 055 000 1234 for instant help.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Joe's Data House • Accra &amp; Kumasi, Ghana.</p>
+      <p>Hours: Mon – Sun, 7:00 AM – 10:30 PM</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
